@@ -16,7 +16,7 @@ Soona Amhaz
 </p>
 
 **Angel Investments**  
-Roboflow, Replit, Varda, Loyal, ZeroMark, Busright, Neon, Atomic Semi, SF Compute Company, etc
+Roboflow, Replit, Varda, Loyal, ZeroMark, Busright, Onodrim, Atomic Semi, SF Compute Company, Neon, etc
 
 **Press**
 * [WSJ](https://www.wsj.com/articles/volt-capital-raises-new-50-million-crypto-fund-11653480001)
